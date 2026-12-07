@@ -4,7 +4,7 @@ Tên nhóm: LeAnhTuan (cá nhân) · Lớp: L3B · Repo: K5-L3B-Track3-Day21-LeA
 
 | STT | Họ và tên | MSSV | Vai trò | Đã nộp link LMS |
 |---|---|---|---|---|
-| 1 | Le Anh Tuan (trưởng nhóm) | 2A202603792 | Làm toàn bộ CP1–CP4 | chưa |
+| 1 | Le Anh Tuan (trưởng nhóm) | 2A202603792 | Làm toàn bộ CP1–CP4 | có |
 
 # Cá nhân
 
